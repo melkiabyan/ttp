@@ -1,0 +1,10 @@
+DATABASE USERS  
+username : ttp_user
+password : userttp2026
+
+
+file .env ( diadmin dan customer)
+DB_DATABASE=ttp_db
+DB_USERNAME=ttp_user
+DB_PASSWORD=userttp2026
+

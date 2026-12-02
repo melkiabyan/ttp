@@ -1,0 +1,32 @@
+# Deploy archives (large local build artifacts)
+/deploy/
+
+# Laravel dependencies & build outputs
+**/vendor/
+**/node_modules/
+**/public/hot
+
+# Environment & secrets
+**/.env
+**/.env.backup
+**/.env.production
+
+# Shared storage junction in admin
+/ttp-admin/public/storage
+
+# Logs & caches
+**/storage/logs/*.log
+**/storage/framework/cache/data/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*.php
+**/bootstrap/cache/*.php
+!**/bootstrap/cache/.gitignore
+
+# Unused source zip archives inside assets
+**/public/customer_img/**/*.zip
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
