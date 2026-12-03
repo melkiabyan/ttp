@@ -3,7 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\CartModel;
-use App\Models\OrderItemModel;
+use App\Models\OrderitemModel;
 use App\Models\OrderModel;
 use App\Models\ProductModel;
 use Illuminate\Http\Request;
@@ -75,7 +75,7 @@ class OrderController extends Controller
                 $product = $lockedProducts[$item->product_id];
                 $unitPrice = $getUnitPrice($product);
 
-                OrderItemModel::create([
+                OrderitemModel::create([
                     'order_id'          => $order->id,
                     'product_id'        => $item->product_id,
                     'quantity'          => $item->quantity,
@@ -92,7 +92,7 @@ class OrderController extends Controller
                 'message' => 'Order berhasil disimpan',
                 'order_id' => $order->id,
             ], 200);
-        } catch (\Exception $e) {
+        } catch (\Throwable $e) {
             DB::rollBack();
             return response()->json([
                 'message' => 'Terjadi error: ' . $e->getMessage(),
